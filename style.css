@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.wrapper {
+    width: 100vw;
+    overflow-x: hidden;
+    background-color: black;
+    text-align: center;
+}
+
+.head {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+}
+
+#back {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+#fore {
+    position: absolute;
+    z-index: 1;
+    bottom: 0;
+    left: 42%;
+    height: 60%;
+}
+
+#txt {
+    position: absolute;
+    left: 20%;
+    top: 20px;
+    font-size: 8rem;
+    z-index: 2;
+    color: white;
+}
+
+.sec {
+    height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.divi {
+    height: 80vh;
+    width: 100%;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+    color: white;
+
+}
+
+#divi1 {
+    background-image: url("surfing.webp");
+}
+
+#divi2 {
+    background-image: url("paragliding.jpg");
+}
+
+#divi3 {
+    background-image: url("rafting.jpg");
+}
+
+article {
+    color: white;
+}
+
+#adventure {
+    color: white;
+}
+
+#navbar {
+    height: 50px;
+    width: 100%;
+    padding-top: 10px;
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    border-bottom: rgb(73, 72, 72);
+}
+
+#navbar a {
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+#navbar a:hover {
+    background-color: #00bcd4;
+    color: black;
+}
+
+a:hover {
+    color: rgb(244, 244, 84);
+}
+
+
+h2 {
+    color: black;
+    background-color: white;
+    font-size: larger;
+}
+
+h3 {
+    color: #00bcd4;
+}
+
+/* ---------- Responsive Breakpoints ---------- */
+
+/* Tablets (up to 1024px) */
+@media (max-width: 1060px) {
+    #txt {
+        font-size: 5rem;
+        top: 15%;
+    }
+
+    #fore {
+        height: 50%;
+    }
+
+    .divi {
+        height: 60vh;
+        font-size: 1.5rem;
+    }
+
+    article {
+        font-size: 1rem;
+    }
+}
+
+
+@media (max-width: 700px) {
+    #txt {
+        font-size: 3.5rem;
+        top: 13%;
+        padding: 10px;
+        margin: 0 auto;
+    }
+
+    #fore {
+        height: 45%;
+    }
+
+    #navbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    .divi {
+        height: 40vh;
+        font-size: 1.2rem;
+        padding: 10px;
+    }
+
+    article, #adventure {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+
+    #iframe{
+        padding: 10px;
+        margin: 0 auto;
+    }
+
+    iframe {
+        height: 200px;
+    }
+}
+/* Mobile Portrait (up to 480px) */
+@media (max-width: 480px) {
+    #txt {
+        font-size: 2.5rem;
+        top: 10%;
+        padding: 10px;
+        margin: 0 auto;
+    }
+
+    #fore {
+        height: 45%;
+    }
+
+    #navbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    .divi {
+        height: 40vh;
+        font-size: 1.2rem;
+        padding: 10px;
+    }
+
+    article, #adventure {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+
+    #iframe{
+        padding: 10px;
+        margin: 0 auto;
+    }
+
+    iframe {
+        height: 200px;
+    }
+}
